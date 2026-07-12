@@ -1,0 +1,4 @@
+First of you need to run server file in server folder then copy your host ip 
+Start gui application over any pc on network.
+enter username
+paste host ip
